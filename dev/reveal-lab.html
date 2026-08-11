@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Reveal lab</title>
+    <style>
+      body {
+        font-family: system-ui, sans-serif;
+        background: #111;
+        color: #eee;
+        margin: 0;
+        padding: 16px;
+      }
+      h1 {
+        font-size: 16px;
+        font-weight: normal;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 12px;
+      }
+      figure {
+        margin: 0;
+        background: #000;
+      }
+      figcaption {
+        font-size: 12px;
+        padding: 4px;
+        text-align: center;
+      }
+      canvas {
+        width: 100%;
+        height: auto;
+        display: block;
+        background: #222;
+      }
+      .controls {
+        margin: 0 0 16px;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      input[type="range"] {
+        flex: 1;
+        min-width: 200px;
+      }
+      .readout {
+        font-variant-numeric: tabular-nums;
+        font-size: 13px;
+      }
+      select,
+      button {
+        font-size: 13px;
+        padding: 4px 8px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Reveal lab — dev only, excluded from production build</h1>
+    <div class="controls">
+      <label>Artwork <select id="artwork"></select></label>
+      <input id="slider" type="range" min="0" max="1000" value="0" />
+      <span class="readout" id="progress-readout">0.000</span>
+      <button id="screenshot30" type="button">Screenshot at 30%</button>
+      <span class="readout" id="frame-readout">idle</span>
+    </div>
+    <div class="grid" id="grid"></div>
+    <script type="module" src="./reveal-lab.js"></script>
+  </body>
+</html>

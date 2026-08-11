@@ -1,0 +1,381 @@
+{
+  "version": 1,
+  "vibes": {
+    "serene": {
+      "label": "Serene",
+      "reveal": "diffusion"
+    },
+    "bold": {
+      "label": "Bold",
+      "reveal": "paint-removal"
+    },
+    "surreal": {
+      "label": "Surreal",
+      "reveal": "fragments"
+    },
+    "minimal": {
+      "label": "Minimal",
+      "reveal": "pixelate"
+    },
+    "cosmic": {
+      "label": "Cosmic",
+      "reveal": "noise"
+    },
+    "lush": {
+      "label": "Lush",
+      "reveal": "organic-mask"
+    }
+  },
+  "artworks": [
+    {
+      "id": "bold-expressionist-lightning-city",
+      "title": "Lightning Over the Stormy Cityscape",
+      "vibe": "bold",
+      "medium": "expressionist impasto",
+      "orientation": "square",
+      "w": 1254,
+      "h": 1254,
+      "dominant": "#080808",
+      "src": {
+        "avif": "/art/bold-expressionist-lightning-city.avif",
+        "webp": "/art/bold-expressionist-lightning-city.webp"
+      }
+    },
+    {
+      "id": "bold-fauvist-harbor-village",
+      "title": "Fauvist Harbor Village at Sunset",
+      "vibe": "bold",
+      "medium": "fauvist oil",
+      "orientation": "landscape",
+      "w": 1536,
+      "h": 1024,
+      "dominant": "#f86808",
+      "src": {
+        "avif": "/art/bold-fauvist-harbor-village.avif",
+        "webp": "/art/bold-fauvist-harbor-village.webp"
+      }
+    },
+    {
+      "id": "bold-woodblock-wave-red-sun",
+      "title": "Indigo Wave Beneath the Red Sun",
+      "vibe": "bold",
+      "medium": "Japanese woodblock",
+      "orientation": "portrait",
+      "w": 1024,
+      "h": 1536,
+      "dominant": "#080808",
+      "src": {
+        "avif": "/art/bold-woodblock-wave-red-sun.avif",
+        "webp": "/art/bold-woodblock-wave-red-sun.webp"
+      }
+    },
+    {
+      "id": "cosmic-ukiyoe-moon-torii",
+      "title": "Moonlit Ukiyo-e Sea and Torii",
+      "vibe": "cosmic",
+      "medium": "ukiyo-e woodblock",
+      "orientation": "landscape",
+      "w": 1536,
+      "h": 1024,
+      "dominant": "#182838",
+      "src": {
+        "avif": "/art/cosmic-ukiyoe-moon-torii.avif",
+        "webp": "/art/cosmic-ukiyoe-moon-torii.webp"
+      }
+    },
+    {
+      "id": "cosmic-vangogh-starry-night",
+      "title": "Cosmic Starry Night Landscape",
+      "vibe": "cosmic",
+      "medium": "post-impressionist (Van Gogh)",
+      "orientation": "square",
+      "w": 1254,
+      "h": 1254,
+      "dominant": "#080808",
+      "src": {
+        "avif": "/art/cosmic-vangogh-starry-night.avif",
+        "webp": "/art/cosmic-vangogh-starry-night.webp"
+      }
+    },
+    {
+      "id": "lush-ukiyoe-bamboo-koi",
+      "title": "Golden Koi in a Bamboo Grove",
+      "vibe": "lush",
+      "medium": "rimpa / ukiyo-e",
+      "orientation": "portrait",
+      "w": 1024,
+      "h": 1536,
+      "dominant": "#181818",
+      "src": {
+        "avif": "/art/lush-ukiyoe-bamboo-koi.avif",
+        "webp": "/art/lush-ukiyoe-bamboo-koi.webp"
+      }
+    },
+    {
+      "id": "lush-vangogh-garden-path",
+      "title": "Overgrown Garden Path",
+      "vibe": "lush",
+      "medium": "post-impressionist (Van Gogh)",
+      "orientation": "portrait",
+      "w": 1023,
+      "h": 1537,
+      "dominant": "#083828",
+      "src": {
+        "avif": "/art/lush-vangogh-garden-path.avif",
+        "webp": "/art/lush-vangogh-garden-path.webp"
+      }
+    },
+    {
+      "id": "minimal-gouache-sailboat",
+      "title": "Solitary Sailboat on Calm Seas",
+      "vibe": "minimal",
+      "medium": "gouache",
+      "orientation": "landscape",
+      "w": 1536,
+      "h": 1024,
+      "dominant": "#b8d8e8",
+      "src": {
+        "avif": "/art/minimal-gouache-sailboat.avif",
+        "webp": "/art/minimal-gouache-sailboat.webp"
+      }
+    },
+    {
+      "id": "minimal-ink-maple-leaf",
+      "title": "Single Maple Leaf",
+      "vibe": "minimal",
+      "medium": "ink line drawing",
+      "orientation": "square",
+      "w": 1254,
+      "h": 1254,
+      "dominant": "#f8e8d8",
+      "src": {
+        "avif": "/art/minimal-ink-maple-leaf.avif",
+        "webp": "/art/minimal-ink-maple-leaf.webp"
+      }
+    },
+    {
+      "id": "minimal-sugimoto-horizon",
+      "title": "Monochrome Horizon Serenity",
+      "vibe": "minimal",
+      "medium": "fine art photography",
+      "orientation": "landscape",
+      "w": 1536,
+      "h": 1024,
+      "dominant": "#383838",
+      "src": {
+        "avif": "/art/minimal-sugimoto-horizon.avif",
+        "webp": "/art/minimal-sugimoto-horizon.webp"
+      }
+    },
+    {
+      "id": "serene-colorpencil-autumn-oak",
+      "title": "Golden Oak in an Autumn Meadow",
+      "vibe": "serene",
+      "medium": "colored pencil",
+      "orientation": "square",
+      "w": 1254,
+      "h": 1254,
+      "dominant": "#f8c898",
+      "src": {
+        "avif": "/art/serene-colorpencil-autumn-oak.avif",
+        "webp": "/art/serene-colorpencil-autumn-oak.webp"
+      }
+    },
+    {
+      "id": "serene-digital-forest-stream",
+      "title": "Quiet Forest Stream",
+      "vibe": "serene",
+      "medium": "soft digital",
+      "orientation": "square",
+      "w": 1254,
+      "h": 1254,
+      "dominant": "#485848",
+      "src": {
+        "avif": "/art/serene-digital-forest-stream.avif",
+        "webp": "/art/serene-digital-forest-stream.webp"
+      }
+    },
+    {
+      "id": "serene-ethereal-dawn-lake",
+      "title": "Misty Dawn on a Quiet Lake",
+      "vibe": "serene",
+      "medium": "ethereal digital",
+      "orientation": "landscape",
+      "w": 1536,
+      "h": 1024,
+      "dominant": "#f8e8e8",
+      "src": {
+        "avif": "/art/serene-ethereal-dawn-lake.avif",
+        "webp": "/art/serene-ethereal-dawn-lake.webp"
+      }
+    },
+    {
+      "id": "serene-gouache-hills",
+      "title": "Rolling Hills at Sunrise",
+      "vibe": "serene",
+      "medium": "gouache",
+      "orientation": "landscape",
+      "w": 1536,
+      "h": 1024,
+      "dominant": "#f8c878",
+      "src": {
+        "avif": "/art/serene-gouache-hills.avif",
+        "webp": "/art/serene-gouache-hills.webp"
+      }
+    },
+    {
+      "id": "serene-pastel-beach-lighthouse",
+      "title": "Twilight Beach with Lighthouse",
+      "vibe": "serene",
+      "medium": "pastel chalk",
+      "orientation": "landscape",
+      "w": 1536,
+      "h": 1024,
+      "dominant": "#987898",
+      "src": {
+        "avif": "/art/serene-pastel-beach-lighthouse.avif",
+        "webp": "/art/serene-pastel-beach-lighthouse.webp"
+      }
+    },
+    {
+      "id": "serene-pencil-stone-bridge",
+      "title": "Misty Stone Bridge and Willow Stream",
+      "vibe": "serene",
+      "medium": "graphite pencil",
+      "orientation": "portrait",
+      "w": 1024,
+      "h": 1536,
+      "dominant": "#e8e8d8",
+      "src": {
+        "avif": "/art/serene-pencil-stone-bridge.avif",
+        "webp": "/art/serene-pencil-stone-bridge.webp"
+      }
+    },
+    {
+      "id": "serene-sumie-pine-cliff",
+      "title": "Misty Sumi-e Mountains with Lone Pine",
+      "vibe": "serene",
+      "medium": "sumi-e ink wash",
+      "orientation": "landscape",
+      "w": 1536,
+      "h": 1024,
+      "dominant": "#f8e8e8",
+      "src": {
+        "avif": "/art/serene-sumie-pine-cliff.avif",
+        "webp": "/art/serene-sumie-pine-cliff.webp"
+      }
+    },
+    {
+      "id": "serene-watercolor-mountain-lake",
+      "title": "Misty Mountain Lake at Dawn",
+      "vibe": "serene",
+      "medium": "watercolor",
+      "orientation": "square",
+      "w": 1254,
+      "h": 1254,
+      "dominant": "#f8d8d8",
+      "src": {
+        "avif": "/art/serene-watercolor-mountain-lake.avif",
+        "webp": "/art/serene-watercolor-mountain-lake.webp"
+      }
+    },
+    {
+      "id": "serene-wisteria-garden-path",
+      "title": "Sunlit Wisteria Garden Path",
+      "vibe": "serene",
+      "medium": "impressionist oil",
+      "orientation": "portrait",
+      "w": 1024,
+      "h": 1536,
+      "dominant": "#383838",
+      "src": {
+        "avif": "/art/serene-wisteria-garden-path.avif",
+        "webp": "/art/serene-wisteria-garden-path.webp"
+      }
+    },
+    {
+      "id": "surreal-clay-vanitas",
+      "title": "Clay Vanitas with Time and Transformation",
+      "vibe": "surreal",
+      "medium": "claymation still life",
+      "orientation": "square",
+      "w": 1254,
+      "h": 1254,
+      "dominant": "#080808",
+      "src": {
+        "avif": "/art/surreal-clay-vanitas.avif",
+        "webp": "/art/surreal-clay-vanitas.webp"
+      }
+    },
+    {
+      "id": "surreal-crewdson-pool",
+      "title": "Stormlit Backyard Pool Retreat",
+      "vibe": "surreal",
+      "medium": "fine art photography",
+      "orientation": "landscape",
+      "w": 1535,
+      "h": 1024,
+      "dominant": "#081818",
+      "src": {
+        "avif": "/art/surreal-crewdson-pool.avif",
+        "webp": "/art/surreal-crewdson-pool.webp"
+      }
+    },
+    {
+      "id": "surreal-floating-islands-waterfall",
+      "title": "Floating Islands in the Waterfall Sky",
+      "vibe": "surreal",
+      "medium": "digital painting",
+      "orientation": "landscape",
+      "w": 1536,
+      "h": 1024,
+      "dominant": "#5878c8",
+      "src": {
+        "avif": "/art/surreal-floating-islands-waterfall.avif",
+        "webp": "/art/surreal-floating-islands-waterfall.webp"
+      }
+    },
+    {
+      "id": "surreal-floating-library",
+      "title": "Celestial Spiral Library",
+      "vibe": "surreal",
+      "medium": "watercolor and ink",
+      "orientation": "portrait",
+      "w": 1024,
+      "h": 1536,
+      "dominant": "#181818",
+      "src": {
+        "avif": "/art/surreal-floating-library.avif",
+        "webp": "/art/surreal-floating-library.webp"
+      }
+    },
+    {
+      "id": "surreal-kurosawa-twin-moons",
+      "title": "Lone Wanderer Beneath Twin Moons",
+      "vibe": "surreal",
+      "medium": "cinematic (Kurosawa)",
+      "orientation": "landscape",
+      "w": 1536,
+      "h": 1024,
+      "dominant": "#382828",
+      "src": {
+        "avif": "/art/surreal-kurosawa-twin-moons.avif",
+        "webp": "/art/surreal-kurosawa-twin-moons.webp"
+      }
+    },
+    {
+      "id": "surreal-wesanderson-diorama",
+      "title": "Floating Bellhop Room in the Clouds",
+      "vibe": "surreal",
+      "medium": "diorama (Anderson)",
+      "orientation": "square",
+      "w": 1254,
+      "h": 1254,
+      "dominant": "#2898a8",
+      "src": {
+        "avif": "/art/surreal-wesanderson-diorama.avif",
+        "webp": "/art/surreal-wesanderson-diorama.webp"
+      }
+    }
+  ]
+}
